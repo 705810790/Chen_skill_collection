@@ -1,0 +1,12 @@
+[submodule "MCU_skill/Chen_mrs_mcu_skill"]
+	path = MCU_skill/Chen_mrs_mcu_skill
+	url = https://github.com/705810790/Chen_mrs_mcu_skill.git
+	branch = main
+[submodule "MCU_skill/Chen_embedded_mcu_skill_factory"]
+	path = MCU_skill/Chen_embedded_mcu_skill_factory
+	url = https://github.com/705810790/Chen_embedded_mcu_skill_factory.git
+	branch = main
+[submodule "Serial_skill/ChenCOM_V1.0"]
+	path = Serial_skill/ChenCOM_V1.0
+	url = https://github.com/705810790/ChenCOM_V1.0.git
+	branch = master
